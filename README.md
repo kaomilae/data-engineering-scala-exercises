@@ -1,14 +1,15 @@
 # data-engineering-scala-exercises
-Repositorio con ejercicios en Scala desarrollados en Databricks. El objetivo es aprender sintaxis básica, estructuras de control, colecciones, funciones, y primeras operaciones con datos en el ecosistema Apache Spark. Pensado como práctica técnica y apoyo para portfolio.
+Repository with Scala exercises developed in Databricks. The goal is to learn basic syntax, control structures, collections, functions, and initial data operations in the Scala ecosystem.
 
-Cómo ejecutar:
+How to run:
 
-Importar el archivo .scala en Databricks o copiar el código dentro de un nuevo notebook.
+Import the .scala file into Databricks or copy the code into a new notebook.
 
-Ejecutar cada celda o bloque según el orden del ejercicio.
+Execute each cell or block in order according to the exercise instructions.
 
-Los notebooks no requieren configuraciones previas especiales salvo un cluster activo.
+The notebooks do not require special previous configurations except for having an active cluster.
 
-Notas:
+Notes:
 
+These exercises are for personal practice and may evolve over time. They are not intended to be complete or final solutions, but rather a repository for ongoing learning and improvement
 Estos ejercicios son de práctica personal y pueden evolucionar con el tiempo. No pretenden ser soluciones completas ni definitivas, sino un repositorio de aprendizaje y mejora continua.
